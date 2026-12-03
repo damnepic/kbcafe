@@ -2,6 +2,20 @@
 
 Newest first. Each entry with a restore tag can be undone with `git revert <tag>..<last commit>`.
 
+## 2026-12-03: the fuller homepage is back, as an indexing test
+
+Restore tag: `restore/2026-12-03-before-homepage-restore`
+
+- The homepage is the version from 2026-10-31 just before the subtraction (`dd02709`): the "Build with AI" hero,
+  both labs under "Learn to fix what AI builds", the goal cards, "New on the menu", the dictionary band, the tool
+  sections and Term of the day. The header nav, the footer and Term of the day on `/dictionary` stay as they are.
+- Why: Google showed four other pages through 2026-10-31 (`/ai-patterns`, `/dictionary/context-window`,
+  `/blog/beginner-guide-to-ai`, `/blog/ai-agent-blanked-26-files`). From mid-November only the homepage appears,
+  and on 2026-12-02 only the homepage was indexed. The subtraction (about 1,460 visible words down to 660, 24 link
+  targets gone) is the largest change in that window. The November core update falls in it too, so this is a test.
+- The lab section carries `id="labs"` for the nav. The meta description no longer says "nothing tracked" (the
+  site runs Plausible) and now fits without being cut off.
+
 ## 2026-10-31: the homepage leads with the labs
 
 Restore tag: `restore/2026-10-31-before-homepage-subtraction`
