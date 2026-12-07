@@ -1,6 +1,9 @@
 // KB Cafe blog, a forward-looking dev blog (NOT a restore of the 450+ dated
 // 2003-2009 posts, which stay as section redirects). Newest first.
 export const POSTS = [
+  { slug: "thumbcraft-free-youtube-thumbnail-maker", title: "ThumbCraft: A Free YouTube Thumbnail Maker Where AI Paints and You Write",
+    date: "2026-12-07", tag: "AI",
+    excerpt: "ThumbCraft is a free YouTube thumbnail maker that runs in your browser: 270 templates, one-click cut-outs, a phone-size preview and a smart split where AI paints the background and your words stay real text." },
   { slug: "the-test-that-could-never-fail", title: "The Test That Could Never Fail",
     date: "2026-10-31", tag: "Build in Public",
     excerpt: "A regex word boundary became an invisible backspace, so a guard test kept passing. Plant a forbidden word in a browser lab, find the hidden character, and prove your repair works in both directions." },
